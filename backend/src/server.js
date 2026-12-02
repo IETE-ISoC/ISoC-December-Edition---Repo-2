@@ -7,6 +7,7 @@ import { startRateLimitJanitor } from './middleware/rateLimit.js';
 import { startOtpJanitor } from './services/otp.service.js';
 import { colors as c } from './services/console.js';
 
+
 async function main() {
   assertSecureConfig();
   await waitForDb();
