@@ -430,4 +430,5 @@ Thank you to the maintainers of these projects. Versions are the ones installed 
 
 In immediate danger, always call **112**.
 #   K A V A C H  
+ #   I S o C - D e c e m b e r - E d i t i o n - - - R e p o - 2  
  
